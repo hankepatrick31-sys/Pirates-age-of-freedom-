@@ -1,0 +1,16 @@
+{
+  "name": "nullspur-vpn-website",
+  "version": "1.0.0",
+  "description": "Webseite für einen RAM-only VPN-Dienst: Startseite, anonyme Registrierung, Kundenkonto, Zahlungen und Admin-Panel.",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
